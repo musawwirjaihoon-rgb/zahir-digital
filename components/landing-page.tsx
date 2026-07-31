@@ -128,13 +128,13 @@ const steps = [
 const pricingPlans = [
   {
     name: "Visibility",
-    price: "AED 1500",
+    price: "AED 1,500",
     description: "For garages starting to improve local search presence.",
     features: ["Google Profile Optimization", "Monthly Posts", "Reports"]
   },
   {
     name: "Lead",
-    price: "AED 2000",
+    price: "AED 2,000",
     description: "For garages that want consistent calls and review growth.",
     highlighted: true,
     features: [
